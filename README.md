@@ -1,8 +1,10 @@
 TasteBook
-
+----------
 TasteBook is a Flutter application that lets users browse, search, view, and add recipes. It was built to practice Flutter navigation, forms, state management, responsive layouts, and local data storage.
 
 Features
+---------
+
 View a list of recipes
 Search recipes by name
 View recipe details
@@ -17,6 +19,7 @@ Provider
 SharedPreferences
 
 Running the Project
+-------------------
 flutter pub get
 flutter run
 
